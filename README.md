@@ -72,46 +72,6 @@ MacOS_Portfolio/
 - npm
 - Git
 
-### Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/bhargavi-0312/MacOS_Portfolio.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd MacOS_Portfolio
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-### Production Build
-
-Generate an optimized production build:
-
-```bash
-npm run build
-```
-
-Preview the production build locally:
-
-```bash
-npm run preview
-```
-
 ## Deployment
 
 The application is deployed using Vercel with GitHub integration.
@@ -132,7 +92,7 @@ This project explores:
 ## About the Developer
 
 **Bhargavi Akula**  
-Computer Science Engineering | Artificial Intelligence
+Computer Science Engineering 
 
 Interested in software engineering, full-stack development, artificial intelligence, and building interactive applications.
 
