@@ -136,13 +136,6 @@ const socials = [
         link: "https://github.com/bhargavi-0312",
     },
     {
-        id: 2,
-        text: "Platform",
-        icon: "/icons/atom.svg",
-        bg: "#4bcb63",
-        link: "https://jsmastery.com/",
-    },
-    {
         id: 3,
         text: "Email",
         icon: "/icons/email.svg",
