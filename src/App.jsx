@@ -4,8 +4,8 @@ import {Draggable} from "gsap/draggable";
 import {
     Safari,
     Terminal,
-    Resume,
     Finder,
+    PdfFile,
     TxtFile,
     ImgFile,
     Contact,
@@ -22,8 +22,8 @@ const App = () => {
             <Dock />
             <Terminal />
             <Safari />
-            <Resume />
             <Finder />
+            <PdfFile />
             <TxtFile />
             <ImgFile />
             <Contact />

@@ -12,7 +12,7 @@ const navLinks = [
     {
         id: 4,
         name: "Resume",
-        type: "resume",
+        href: "/files/Akula_Bhargavi_Resume.pdf",
     },
 ];
 
@@ -189,19 +189,33 @@ const photosLinks = [
 const gallery = [
     {
         id: 1,
-        img: "/images/gal1.png",
+        name: "Bhargavi",
+        img: "/images/bhargavi.jpg",
     },
     {
         id: 2,
-        img: "/images/gal2.png",
+        name: "Casual Bhargavi",
+        img: "/images/bhargavi-2.jpg",
     },
     {
         id: 3,
-        img: "/images/gal3.png",
+        name: "Bhargavi at Conference",
+        img: "/images/bhargavi-3.jpeg",
     },
     {
         id: 4,
-        img: "/images/gal4.png",
+        name: "NPTEL Java Certificate",
+        img: "/images/nptel-java-certificate.png",
+    },
+    {
+        id: 5,
+        name: "freeCodeCamp Certificate",
+        img: "/images/freecodecamp-certificate.png",
+    },
+    {
+        id: 6,
+        name: "Udemy Certificate",
+        img: "/images/udemy-certificate.png",
     },
 ];
 
@@ -446,12 +460,11 @@ const RESUME_LOCATION = {
     children: [
         {
             id: 1,
-            name: "Resume.pdf",
+            name: "Akula_Bhargavi_Resume.pdf",
             icon: "/images/pdf.png",
             kind: "file",
             fileType: "pdf",
-            // you can add `href` if you want to open a hosted resume
-            // href: "/your/resume/path.pdf",
+            href: "/files/Akula_Bhargavi_Resume.pdf",
         },
     ],
 };
@@ -496,12 +509,12 @@ const INITIAL_Z_INDEX = 1000;
 const WINDOW_CONFIG = {
     finder: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
     contact: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    resume: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
     safari: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
     photos: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
     terminal: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
     txtfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
     imgfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
+    pdffile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
 };
 
 export { INITIAL_Z_INDEX, WINDOW_CONFIG };

@@ -14,7 +14,7 @@ const aboutPhotos = locations.about.children
 
 const libraryPhotos = gallery.map((photo) => ({
     ...photo,
-    name: `Gallery photo ${photo.id}`,
+    name: photo.name || `Gallery photo ${photo.id}`,
 }));
 
 const photoCollections = {

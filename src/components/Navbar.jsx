@@ -57,9 +57,19 @@ const Navbar = () => {
                 <img src="/images/logo.svg" alt="logo"/>
                 <p className="font-bold">Bhargavi's Portfolio</p>
                 <ul>
-                    {navLinks.map(({ id, name, type }) => (
+                    {navLinks.map(({ id, name, type, href }) => (
                         <li key={id}>
-                            <button type="button" onClick={() => openWindow(type)}>
+                            <button
+                                type="button"
+                                onClick={() =>
+                                    href
+                                        ? openWindow("pdffile", {
+                                              name: "Akula_Bhargavi_Resume.pdf",
+                                              href,
+                                          })
+                                        : openWindow(type)
+                                }
+                            >
                                 {name}
                             </button>
                         </li>

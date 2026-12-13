@@ -26,7 +26,7 @@ const Finder = () => {
         }
 
         if (item.fileType === "pdf") {
-            openWindow("resume", item);
+            openWindow("pdffile", item);
             return;
         }
 
