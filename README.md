@@ -2,7 +2,7 @@
 
 An interactive, macOS-inspired developer portfolio built to explore desktop-like user experiences on the web. Designed with a window-based interface, application-style navigation, and interactive components to present my work, technical interests, and projects.
 
-**Live:** [View Portfolio](YOUR_VERCEL_URL)  
+**Live:** [View Portfolio](https://mac-os-portfolio-eta.vercel.app/)  
 **Repository:** [MacOS_Portfolio](https://github.com/bhargavi-0312/MacOS_Portfolio)
 
 ---
