@@ -497,6 +497,402 @@ body {
                         @apply cursor-grabbing;
                     }
                 }
+
+                @layer components {
+                    #assistant,
+                    #visionlab,
+                    #developerlab,
+                    #accessibility {
+                        @apply absolute bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
+                        max-width: calc(100vw - 2rem);
+                        max-height: calc(100dvh - 6rem);
+                    }
+
+                    #assistant {
+                        @apply w-[min(520px,calc(100vw-2rem))] top-[12vh] left-[28vw];
+                    }
+
+                    #visionlab {
+                        @apply w-[min(820px,calc(100vw-2rem))] top-[9vh] left-[18vw];
+                    }
+
+                    #developerlab {
+                        @apply w-[min(760px,calc(100vw-2rem))] top-[12vh] left-[20vw];
+                    }
+
+                    #accessibility {
+                        @apply w-[min(460px,calc(100vw-2rem))] top-24 right-8;
+                    }
+
+                    #assistant #window-header h2,
+                    #visionlab #window-header h2,
+                    #developerlab #window-header h2,
+                    #accessibility #window-header h2 {
+                        @apply font-semibold text-sm text-gray-700;
+                    }
+
+                    .assistant-window,
+                    .vision-window,
+                    .developer-window,
+                    .accessibility-window {
+                        @apply overflow-auto;
+                        max-height: calc(100dvh - 10rem);
+                    }
+
+                    .assistant-window {
+                        @apply bg-[#f7f8fb] p-5;
+                    }
+
+                    .assistant-status,
+                    .developer-live,
+                    .vision-local {
+                        @apply flex items-center gap-1.5 text-xs text-gray-500;
+                    }
+
+                    .assistant-status span,
+                    .developer-live span {
+                        @apply size-2 rounded-full bg-emerald-500;
+                    }
+
+                    .assistant-intro {
+                        @apply flex items-start gap-3;
+                    }
+
+                    .assistant-avatar {
+                        @apply flex size-11 flex-none items-center justify-center rounded-2xl bg-indigo-100 text-indigo-700;
+                    }
+
+                    .eyebrow {
+                        @apply flex items-center gap-1.5 text-[10px] font-semibold tracking-[0.12em] text-indigo-600;
+                    }
+
+                    .assistant-intro h3,
+                    .vision-heading h3,
+                    .developer-heading h3,
+                    .accessibility-window h3 {
+                        @apply mt-1 text-xl font-semibold tracking-tight text-gray-900;
+                    }
+
+                    .assistant-intro > div:last-child > p:last-child,
+                    .vision-heading > div > p:last-child,
+                    .developer-heading > p:last-child,
+                    .accessibility-description {
+                        @apply mt-1 text-xs leading-relaxed text-gray-500;
+                    }
+
+                    .assistant-suggestions {
+                        @apply mt-4 flex flex-wrap gap-2;
+                    }
+
+                    .assistant-suggestions button {
+                        @apply rounded-full border border-gray-200 bg-white px-3 py-1.5 text-[11px] text-gray-600 transition-colors hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700;
+                    }
+
+                    .assistant-messages {
+                        @apply mt-4 flex max-h-52 min-h-32 flex-col gap-3 overflow-y-auto py-1;
+                    }
+
+                    .assistant-message {
+                        @apply flex items-start gap-2 text-sm leading-relaxed;
+                    }
+
+                    .assistant-message > svg {
+                        @apply mt-2 flex-none text-indigo-600;
+                    }
+
+                    .assistant-message p {
+                        @apply max-w-[88%] rounded-2xl bg-white px-3.5 py-2.5 text-gray-700 shadow-sm;
+                    }
+
+                    .assistant-message.user {
+                        @apply justify-end;
+                    }
+
+                    .assistant-message.user p {
+                        @apply bg-indigo-600 text-white;
+                    }
+
+                    .assistant-composer {
+                        @apply flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-3 py-2 shadow-sm;
+                    }
+
+                    .assistant-composer > svg {
+                        @apply flex-none text-gray-400;
+                    }
+
+                    .assistant-composer input {
+                        @apply min-w-0 flex-1 bg-transparent text-sm text-gray-800 outline-none placeholder:text-gray-400;
+                    }
+
+                    .assistant-composer button {
+                        @apply flex size-8 flex-none items-center justify-center rounded-lg bg-indigo-600 text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-gray-200 disabled:text-gray-400;
+                    }
+
+                    .assistant-footer {
+                        @apply mt-3 flex items-center justify-between gap-3 text-[10px] text-gray-400;
+                    }
+
+                    .assistant-footer button,
+                    .developer-section-title button {
+                        @apply flex flex-none items-center gap-1 text-xs font-medium text-indigo-600 hover:text-indigo-800;
+                    }
+
+                    .vision-window,
+                    .developer-window,
+                    .accessibility-window {
+                        @apply bg-white p-5;
+                    }
+
+                    .vision-heading {
+                        @apply mb-4 flex items-start justify-between gap-3;
+                    }
+
+                    .vision-reset {
+                        @apply flex items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-xs text-gray-600 hover:bg-gray-50;
+                    }
+
+                    .vision-upload {
+                        @apply flex min-h-56 cursor-pointer flex-col items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-gray-200 bg-gray-50 text-center transition-colors hover:border-indigo-300 hover:bg-indigo-50/40;
+                    }
+
+                    .vision-upload input,
+                    .vision-replace input {
+                        @apply sr-only;
+                    }
+
+                    .vision-upload-icon {
+                        @apply mb-1 flex size-12 items-center justify-center rounded-2xl bg-indigo-100 text-indigo-600;
+                    }
+
+                    .vision-upload strong {
+                        @apply text-sm font-semibold text-gray-800;
+                    }
+
+                    .vision-upload > span:last-child {
+                        @apply text-xs text-gray-500;
+                    }
+
+                    .vision-workspace {
+                        @apply grid grid-cols-[minmax(0,1.5fr)_minmax(210px,1fr)] gap-4;
+                    }
+
+                    .vision-preview {
+                        @apply flex min-h-64 items-center justify-center overflow-hidden rounded-xl bg-[#f1f2f5] p-2;
+                    }
+
+                    .vision-preview canvas {
+                        @apply max-h-80 max-w-full object-contain;
+                    }
+
+                    .vision-controls h4,
+                    .developer-content h4 {
+                        @apply text-sm font-semibold text-gray-800;
+                    }
+
+                    .vision-controls > div:first-child p {
+                        @apply mt-1 text-xs text-gray-500;
+                    }
+
+                    .vision-filters {
+                        @apply mt-3 flex flex-wrap gap-1.5;
+                    }
+
+                    .vision-filters button {
+                        @apply rounded-lg border border-gray-200 px-2.5 py-1.5 text-[11px] text-gray-600 hover:bg-gray-50;
+                    }
+
+                    .vision-filters button.selected {
+                        @apply border-indigo-200 bg-indigo-50 text-indigo-700;
+                    }
+
+                    .vision-metadata {
+                        @apply mt-4 space-y-2 border-t border-gray-100 pt-3;
+                    }
+
+                    .vision-metadata div {
+                        @apply flex items-start justify-between gap-2 text-[11px];
+                    }
+
+                    .vision-metadata dt {
+                        @apply flex-none text-gray-400;
+                    }
+
+                    .vision-metadata dd {
+                        @apply max-w-[65%] truncate text-right text-gray-700;
+                    }
+
+                    .vision-replace {
+                        @apply mt-4 inline-flex cursor-pointer rounded-lg border border-gray-200 px-3 py-2 text-xs font-medium text-gray-700 hover:bg-gray-50;
+                    }
+
+                    .vision-note {
+                        @apply mt-4 flex items-start gap-2 rounded-xl bg-emerald-50 px-3 py-2.5 text-xs leading-relaxed text-emerald-800;
+                    }
+
+                    .vision-note svg {
+                        @apply mt-0.5 flex-none;
+                    }
+
+                    .vision-error {
+                        @apply mt-3 text-xs font-medium text-red-600;
+                    }
+
+                    .developer-heading {
+                        @apply border-b border-gray-100 pb-4;
+                    }
+
+                    .developer-stats {
+                        @apply grid grid-cols-3 gap-3 py-4;
+                    }
+
+                    .developer-stats article {
+                        @apply grid grid-cols-[auto_1fr] items-center gap-x-2 rounded-xl bg-gray-50 p-3;
+                    }
+
+                    .developer-stats article svg {
+                        @apply row-span-2 text-indigo-600;
+                    }
+
+                    .developer-stats strong {
+                        @apply text-lg font-semibold leading-none text-gray-900;
+                    }
+
+                    .developer-stats article span {
+                        @apply mt-1 text-[10px] text-gray-500;
+                    }
+
+                    .developer-content {
+                        @apply grid grid-cols-2 gap-6 border-t border-gray-100 pt-4;
+                    }
+
+                    .developer-section-title {
+                        @apply mb-2 flex items-center justify-between gap-2;
+                    }
+
+                    .developer-projects {
+                        @apply space-y-1;
+                    }
+
+                    .developer-projects button {
+                        @apply flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-xs text-gray-700 hover:bg-gray-50;
+                    }
+
+                    .developer-projects button img {
+                        @apply size-7 object-contain;
+                    }
+
+                    .developer-projects button span {
+                        @apply min-w-0 flex-1 truncate;
+                    }
+
+                    .developer-projects button svg {
+                        @apply flex-none text-gray-400;
+                    }
+
+                    .developer-skills {
+                        @apply mt-2 space-y-2;
+                    }
+
+                    .developer-skills article h5 {
+                        @apply mb-1 text-[10px] font-medium text-gray-400;
+                    }
+
+                    .developer-skills article div {
+                        @apply flex flex-wrap gap-1;
+                    }
+
+                    .developer-skills article span {
+                        @apply rounded-md bg-indigo-50 px-2 py-1 text-[10px] text-indigo-700;
+                    }
+
+                    .developer-footnote {
+                        @apply mt-4 border-t border-gray-100 pt-3 text-[10px] leading-relaxed text-gray-400;
+                    }
+
+                    .accessibility-options {
+                        @apply mt-4 divide-y divide-gray-100;
+                    }
+
+                    .accessibility-option {
+                        @apply flex cursor-pointer items-center gap-3 py-3;
+                    }
+
+                    .accessibility-option-icon {
+                        @apply flex size-9 flex-none items-center justify-center rounded-xl bg-indigo-50 text-indigo-700;
+                    }
+
+                    .accessibility-option-copy {
+                        @apply flex min-w-0 flex-1 flex-col gap-0.5;
+                    }
+
+                    .accessibility-option-copy strong {
+                        @apply text-sm font-medium text-gray-800;
+                    }
+
+                    .accessibility-option-copy > span {
+                        @apply text-[11px] text-gray-500;
+                    }
+
+                    .accessibility-option input {
+                        @apply size-4 accent-indigo-600;
+                    }
+
+                    .accessibility-note {
+                        @apply mt-3 rounded-lg bg-gray-50 p-3 text-[11px] leading-relaxed text-gray-500;
+                    }
+
+                    .portfolio-shell :focus-visible {
+                        outline: 3px solid #4f46e5;
+                        outline-offset: 3px;
+                    }
+
+                    .portfolio-shell.high-contrast {
+                        filter: contrast(1.25);
+                    }
+
+                    .portfolio-shell.larger-text {
+                        font-size: 112.5%;
+                    }
+
+                    .portfolio-shell.reduced-motion *,
+                    .portfolio-shell.reduced-motion *::before,
+                    .portfolio-shell.reduced-motion *::after {
+                        animation-duration: 0.01ms !important;
+                        animation-iteration-count: 1 !important;
+                        scroll-behavior: auto !important;
+                        transition-duration: 0.01ms !important;
+                    }
+
+                    @media (max-width: 640px) {
+                        #assistant,
+                        #visionlab,
+                        #developerlab,
+                        #accessibility {
+                            @apply left-2 right-2 top-16 w-auto;
+                            max-width: none;
+                        }
+
+                        .assistant-window,
+                        .vision-window,
+                        .developer-window,
+                        .accessibility-window {
+                            padding: 1rem;
+                        }
+
+                        .assistant-footer {
+                            align-items: flex-start;
+                        }
+
+                        .vision-workspace,
+                        .developer-content {
+                            grid-template-columns: minmax(0, 1fr);
+                        }
+
+                        .vision-preview {
+                            min-height: 180px;
+                        }
+                    }
+                }
             }
         }
     }
